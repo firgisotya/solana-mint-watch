@@ -18,3 +18,11 @@ CoinGecko provides token identity, 24-hour USD volume, and indexed liquidity. A 
 ## How Solana is used
 
 The agent reads mint and freeze authorities using finalized getAccountInfo, records the exact slot, and reports changes in those authorities. The published Solana Explorer link supports follow-up investigation.
+
+## Evidence
+
+The first GIF shows two live observations of the Jupiter mint on Solana mainnet. The second shows a controlled rule test and the commands to reproduce it. The simulated liquidity and authority changes appear only in the test.
+
+![Two live Jupiter mint observations with CoinGecko data and finalized Solana slots](evidence/live-observations.gif)
+
+![Passing alert rules with a labeled synthetic fixture](evidence/alert-rule-test.gif)
